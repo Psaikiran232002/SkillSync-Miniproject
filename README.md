@@ -66,3 +66,6 @@ Render (web service) and Neon (PostgreSQL), both on their free plans. Step by st
 - [docs/API.md](docs/API.md): REST API overview
 - [docs/DEPLOY.md](docs/DEPLOY.md): free hosting
 - [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md): licences and data sources
+
+- ### Live Link:-
+- https://skillsync-68fc.onrender.com
